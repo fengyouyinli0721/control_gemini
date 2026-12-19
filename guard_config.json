@@ -1,0 +1,12 @@
+{
+  "gemini_root": "C:/Users/64868/AppData/Local/Google/Gemini",
+  "gemini_exe": "Gemini.exe",
+  "proxy_url": "http://127.0.0.1:7890",
+  "vpn_gui_path": "C:/Users/64868/AppData/Local/Programs/龙猫云-官方版/Apex.exe",
+  "vpn_service_name": "uanetlmclientappapexHelperService",
+  "vpn_service_exe": "C:/ProgramData/uanetlmclientappapexHelperService/helper-service.exe",
+  "vpn_adapter_name": "龙猫云-官方版",
+  "poll_seconds": 1.0,
+  "request_timeout_seconds": 2.5,
+  "foreign_confirmations": 2
+}

@@ -1,0 +1,26 @@
+# Runtime state and logs
+.runtime/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Added by dsh-github-autopush
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+dist/
+build/
+*.pem
+*.key
+*.p12
+.credentials.yaml
+.tmp/
